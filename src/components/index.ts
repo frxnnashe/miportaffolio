@@ -14,6 +14,8 @@ import Works from "./sections/Works";
 import Feedbacks from "./sections/Feedbacks";
 import Contact from "./sections/Contact";
 import CanvasLoader from "./layout/Loader";
+import Footer from "./layout/Footer";
+import WhatsAppButton from "./layout/WhatsAppButton";
 
 export {
   Hero,
@@ -25,6 +27,8 @@ export {
   Feedbacks,
   Contact,
   CanvasLoader,
+  Footer,
+  WhatsAppButton,
   EarthCanvas,
   BallCanvas,
   ComputersCanvas,

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "work": "Trabajo",
+    "contact": "Contacto",
+    "translate": "EN"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "role1": "Desarrollo soluciones tecnológicas",
+    "role2": "que optimizan procesos empresariales"
+  },
+  "about": {
+    "subtitle": "Introducción",
+    "title": "Visión General.",
+    "content": "Diseño web orientado a resultados para personas reales. Desarrollo herramientas digitales que optimizan procesos empresariales, mejoran la eficiencia operativa y generan valor medible para organizaciones."
+  },
+  "tech": {
+    "subtitle": "Tecnologías que domino",
+    "title": "Tech Stack."
+  },
+  "works": {
+    "subtitle": "Casos de éxito",
+    "title": "Proyectos.",
+    "content": "Proyectos que demuestran mi capacidad para resolver desafíos complejos mediante soluciones tecnológicas personalizadas.",
+    "viewProject": "Ver proyecto →"
+  },
+  "feedbacks": {
+    "subtitle": "Testimonios de clientes",
+    "title": "Opiniones."
+  },
+  "contact": {
+    "subtitle": "Ponte en contacto",
+    "title": "Contacto.",
+    "form": {
+      "name": {
+        "label": "Tu Nombre",
+        "placeholder": "¿Cómo te llamas?"
+      },
+      "email": {
+        "label": "Tu Email",
+        "placeholder": "¿Cuál es tu email?"
+      },
+      "message": {
+        "label": "Tu Mensaje",
+        "placeholder": "¿Qué quieres decirme?"
+      },
+      "submit": "Enviar",
+      "sending": "Enviando...",
+      "success": "¡Gracias! Te responderé pronto.",
+      "error": "Algo salió mal. Intenta de nuevo."
+    }
+  },
+  "footer": {
+    "email": "Email",
+    "phone": "Teléfono",
+    "rights": "Todos los derechos reservados"
+  },
+  "meta": {
+    "title": "Francisco Rocchia — Soluciones Tecnológicas"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "about": "About Me",
+    "work": "Work",
+    "contact": "Contact",
+    "translate": "ES"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role1": "I develop technological solutions",
+    "role2": "that optimize business processes"
+  },
+  "about": {
+    "subtitle": "Introduction",
+    "title": "Overview.",
+    "content": "Results-oriented web design for real people. I develop digital tools that optimize business processes, improve operational efficiency, and generate measurable value for organizations."
+  },
+  "tech": {
+    "subtitle": "Technologies I Master",
+    "title": "Tech Stack."
+  },
+  "works": {
+    "subtitle": "Success Stories",
+    "title": "Projects.",
+    "content": "Projects that demonstrate my ability to solve complex challenges through customized technological solutions.",
+    "viewProject": "View project →"
+  },
+  "feedbacks": {
+    "subtitle": "Client Testimonials",
+    "title": "Testimonials."
+  },
+  "contact": {
+    "subtitle": "Get in touch",
+    "title": "Contact.",
+    "form": {
+      "name": {
+        "label": "Your Name",
+        "placeholder": "What's your name?"
+      },
+      "email": {
+        "label": "Your Email",
+        "placeholder": "What's your email?"
+      },
+      "message": {
+        "label": "Your Message",
+        "placeholder": "What do you want to say?"
+      },
+      "submit": "Send",
+      "sending": "Sending...",
+      "success": "Thanks! I'll reply soon.",
+      "error": "Something went wrong. Please try again."
+    }
+  },
+  "footer": {
+    "email": "Email",
+    "phone": "Phone",
+    "rights": "All rights reserved"
+  },
+  "meta": {
+    "title": "Francisco Rocchia — Technology Solutions"
+  }
+}

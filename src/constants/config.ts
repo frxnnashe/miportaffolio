@@ -40,55 +40,47 @@ type TConfig = {
 
 export const config: TConfig = {
   html: {
-    title: "John Doe — 3D Portfolio",
-    fullName: "John Doe",
-    email: "johndoe@mail.com",
+    title: "Francisco Rocchia — Soluciones Tecnológicas",
+    fullName: "Francisco Rocchia",
+    email: "franciscorocchia@gmail.com",
   },
   hero: {
-    name: "John Doe",
-    p: ["I develop 3D visuals, user", "interfaces and web applications"],
+    name: "Francisco Rocchia",
+    p: ["Desarrollo soluciones tecnológicas", "que optimizan procesos empresariales"],
   },
   contact: {
-    p: "Get in touch",
-    h2: "Contact.",
+    p: "Ponte en contacto",
+    h2: "Contacto.",
     form: {
       name: {
-        span: "Your Name",
-        placeholder: "What's your name?",
+        span: "Tu Nombre",
+        placeholder: "¿Cómo te llamas?",
       },
-      email: { span: "Your Email", placeholder: "What's your email?" },
+      email: { span: "Tu Email", placeholder: "¿Cuál es tu email?" },
       message: {
-        span: "Your Message",
-        placeholder: "What do you want to say?",
+        span: "Tu Mensaje",
+        placeholder: "¿Qué quieres decirme?",
       },
     },
   },
   sections: {
     about: {
-      p: "Introduction",
-      h2: "Overview.",
-      content: `I'm a skilled software developer with experience in TypeScript and
-      JavaScript, and expertise in frameworks like React, Node.js, and
-      Three.js. I'm a quick learner and collaborate closely with clients to
-      create efficient, scalable, and user-friendly solutions that solve
-      real-world problems. Let's work together to bring your ideas to life!`,
+      p: "Introducción",
+      h2: "Visión General.",
+      content: `Diseño web orientado a resultados para personas reales. Desarrollo herramientas digitales que optimizan procesos empresariales, mejoran la eficiencia operativa y generan valor medible para organizaciones.`,
     },
     experience: {
-      p: "What I have done so far",
-      h2: "Work Experience.",
+      p: "Mi trayectoria profesional",
+      h2: "Experiencia Laboral.",
     },
     feedbacks: {
-      p: "What others say",
-      h2: "Testimonials.",
+      p: "Testimonios de clientes",
+      h2: "Opiniones.",
     },
     works: {
-      p: "My work",
-      h2: "Projects.",
-      content: `Following projects showcases my skills and experience through
-    real-world examples of my work. Each project is briefly described with
-    links to code repositories and live demos in it. It reflects my
-    ability to solve complex problems, work with different technologies,
-    and manage projects effectively.`,
+      p: "Casos de éxito",
+      h2: "Proyectos.",
+      content: `Proyectos que demuestran mi capacidad para resolver desafíos complejos mediante soluciones tecnológicas personalizadas.`,
     },
   },
 };

@@ -5,8 +5,8 @@ import { motion } from "framer-motion";
 import { services } from "../../constants";
 import { SectionWrapper } from "../../hoc";
 import { fadeIn } from "../../utils/motion";
-import { config } from "../../constants/config";
 import { Header } from "../atoms/Header";
+import { useLanguage } from "../../i18n/LanguageContext";
 
 interface IServiceCard {
   index: number;
@@ -44,15 +44,21 @@ const ServiceCard: React.FC<IServiceCard> = ({ index, title, icon }) => (
 );
 
 const About = () => {
+  const { t } = useLanguage();
+  
   return (
     <>
-      <Header useMotion={true} {...config.sections.about} />
+      <Header 
+        useMotion={true} 
+        p={t("about.subtitle") as string}
+        h2={t("about.title") as string}
+      />
 
       <motion.p
         variants={fadeIn("", "", 0.1, 1)}
         className="text-secondary mt-4 max-w-3xl text-[17px] leading-[30px]"
       >
-        {config.sections.about.content}
+        {t("about.content") as string}
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10 max-sm:justify-center">
