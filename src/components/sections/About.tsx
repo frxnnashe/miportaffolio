@@ -10,38 +10,39 @@ import { useLanguage } from "../../i18n/LanguageContext";
 
 interface IServiceCard {
   index: number;
-  title: string;
+  id: string;
   icon: string;
 }
 
-const ServiceCard: React.FC<IServiceCard> = ({ index, title, icon }) => (
-  <Tilt
-    glareEnable
-    tiltEnable
-    tiltMaxAngleX={30}
-    tiltMaxAngleY={30}
-    glareColor="#aaa6c3"
-  >
-    <div className="max-w-[250px] w-full xs:w-[250px]">
-      <motion.div
-        variants={fadeIn("right", "spring", index * 0.5, 0.75)}
-        className="green-pink-gradient shadow-card w-full rounded-[20px] p-[1px]"
-      >
-        <div className="bg-tertiary flex min-h-[280px] flex-col items-center justify-evenly rounded-[20px] px-12 py-5">
-          <img
-            src={icon}
-            alt="web-development"
-            className="h-16 w-16 object-contain"
-          />
+const ServiceCard: React.FC<IServiceCard> = ({ index, id, icon }) => {
+  const { t } = useLanguage();
 
-          <h3 className="text-center text-[20px] font-bold text-white">
-            {title}
+  return (
+    <Tilt
+      glareEnable
+      tiltEnable
+      tiltMaxAngleX={30}
+      tiltMaxAngleY={30}
+      glareColor="#aaa6c3"
+      className="h-full"
+    >
+      <motion.div
+        variants={fadeIn("right", "spring", index * 0.15, 0.75)}
+        className="green-pink-gradient shadow-card h-full rounded-[20px] p-[1px]"
+      >
+        <div className="bg-tertiary flex h-full min-h-[310px] flex-col items-center justify-center gap-5 rounded-[20px] px-5 py-8">
+          <img src={icon} alt="" className="h-16 w-16 object-contain" />
+          <h3 className="text-center text-[19px] font-bold leading-6 text-white">
+            {t(`services.${id}.title`) as string}
           </h3>
+          <p className="text-secondary text-center text-[13px] leading-5">
+            {t(`services.${id}.description`) as string}
+          </p>
         </div>
       </motion.div>
-    </div>
-  </Tilt>
-);
+    </Tilt>
+  );
+};
 
 const About = () => {
   const { t } = useLanguage();
@@ -61,9 +62,9 @@ const About = () => {
         {t("about.content") as string}
       </motion.p>
 
-      <div className="mt-20 flex flex-wrap gap-10 max-sm:justify-center">
+      <div className="mt-20 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
         {services.map((service, index) => (
-          <ServiceCard key={service.title} index={index} {...service} />
+          <ServiceCard key={service.id} index={index} {...service} />
         ))}
       </div>
     </>

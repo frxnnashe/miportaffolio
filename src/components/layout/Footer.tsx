@@ -3,7 +3,7 @@ import { config } from "../../constants/config";
 import { useLanguage } from "../../i18n/LanguageContext";
 
 const Footer = () => {
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   const scrollToSection = (id: string) => {

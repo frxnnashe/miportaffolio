@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 import { styles } from "../../constants/styles";
 import { navLinks } from "../../constants";
-import { logo, menu, close } from "../../assets";
+import { menu, close } from "../../assets";
 import { config } from "../../constants/config";
 import { useLanguage } from "../../i18n/LanguageContext";
 
@@ -24,15 +24,12 @@ const Navbar = () => {
       }
     };
 
-    window.addEventListener("scroll", handleScroll);
-
     const navbarHighlighter = () => {
       const sections = document.querySelectorAll("section[id]");
 
       sections.forEach((current) => {
         const sectionId = current.getAttribute("id");
-        // @ts-ignore
-        const sectionHeight = current.offsetHeight;
+        const sectionHeight = (current as HTMLElement).offsetHeight;
         const sectionTop =
           current.getBoundingClientRect().top - sectionHeight * 0.2;
 
@@ -42,6 +39,7 @@ const Navbar = () => {
       });
     };
 
+    window.addEventListener("scroll", handleScroll);
     window.addEventListener("scroll", navbarHighlighter);
 
     return () => {
@@ -61,13 +59,17 @@ const Navbar = () => {
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between">
         <Link
           to="/"
-          className="flex items-center gap-2"
+          className="flex items-center gap-3"
           onClick={() => {
             window.scrollTo(0, 0);
           }}
         >
-          <img src={logo} alt="logo" className="h-9 w-9 object-contain" />
-          <p className="flex cursor-pointer text-[18px] font-bold text-white ">
+          <img
+            src="/gjr-logo.png"
+            alt="GJR Desarrollos"
+            className="h-16 w-auto object-contain"
+          />
+          <p className="flex cursor-pointer text-[18px] font-bold text-white">
             {config.html.title}
           </p>
         </Link>
@@ -83,11 +85,10 @@ const Navbar = () => {
               <a href={`#${nav.id}`}>{t(`nav.${nav.id}`) as string}</a>
             </li>
           ))}
-          {/* Language Toggle Button */}
           <li>
             <button
               onClick={toggleLanguage}
-              className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-[14px] font-medium text-white transition-all duration-200 hover:bg-white/10 hover:border-white/30"
+              className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-[14px] font-medium text-white transition-all duration-200 hover:border-white/30 hover:bg-white/10"
               title={language === "es" ? "Switch to English" : "Cambiar a Español"}
             >
               <svg
@@ -138,7 +139,6 @@ const Navbar = () => {
                 </li>
               ))}
             </ul>
-            {/* Mobile Language Toggle Button */}
             <button
               onClick={() => {
                 toggleLanguage();

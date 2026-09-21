@@ -16,16 +16,17 @@ import {
   css,
   reactjs,
   mongodb,
+  marketing,
 } from "../assets";
 
 export const navLinks: TNavLink[] = [
   {
     id: "about",
-    title: "Sobre mí",
+    title: "Empresa",
   },
   {
     id: "work",
-    title: "Trabajo",
+    title: "Proyectos",
   },
   {
     id: "contact",
@@ -35,20 +36,24 @@ export const navLinks: TNavLink[] = [
 
 const services: TService[] = [
   {
-    title: "Desarrollador de Soluciones Tecnológicas Empresariales",
+    id: "software",
     icon: web,
   },
   {
-    title: "Optimización de Procesos Digitales",
+    id: "automation",
     icon: backend,
   },
   {
-    title: "Desarrollo Web Orientado a Resultados",
+    id: "websites",
     icon: mobile,
   },
   {
-    title: "Consultoría Tecnológica B2B",
+    id: "consulting",
     icon: creator,
+  },
+  {
+    id: "marketing",
+    icon: marketing,
   },
 ];
 
@@ -85,38 +90,91 @@ const technologies: TTechnology[] = [
 
 const experiences: TExperience[] = [];
 
-const testimonials: TTestimonial[] = [
-  {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
-  },
-  {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
-  },
-];
+const testimonials: TTestimonial[] = [];
 
 const projects: TProject[] = [
   {
+    name: "Concepto | Gestión de gimnasios",
+    description:
+      "Sistema privado para Grupo AFP que reúne alumnos, actividades, abonos, facturación y gestión por sucursal. Sus paneles de administración y profesores permiten seguir asistencias, crear planes de entrenamiento y registrar evaluaciones.",
+    tags: [
+      { name: "sistema", color: "blue-text-gradient" },
+      { name: "gestión", color: "green-text-gradient" },
+      { name: "gimnasios", color: "pink-text-gradient" },
+    ],
+    image: "/projects/concepto-actividades.jpg",
+    images: [
+      "/projects/concepto-actividades.jpg",
+      "/projects/concepto-alumnos.jpg",
+      "/projects/concepto-facturacion.jpg",
+      "/projects/concepto-packs.jpg",
+      "/projects/concepto-profesor-panel.jpg",
+      "/projects/concepto-planes.jpg",
+      "/projects/concepto-rutinas.jpg",
+      "/projects/concepto-evaluaciones.jpg",
+    ],
+    isPrivate: true,
+  },
+  {
+    name: "Complejo Don H",
+    description:
+      "Sitio web para complejo turístico con una estética visual centrada en piscina, instalaciones y ubicación. La página organiza servicios, galería, mapa, testimonios y contacto para facilitar reservas directas.",
+    tags: [
+      {
+        name: "web",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "turismo",
+        color: "green-text-gradient",
+      },
+      {
+        name: "reservas",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "/projects/complejo-don-h-1.png",
+    images: [
+      "/projects/complejo-don-h-1.png",
+      "/projects/complejo-don-h-2.png",
+      "/projects/complejo-don-h-3.png",
+      "/projects/complejo-don-h-4.png",
+      "/projects/complejo-don-h-5.png"
+    ],
+    projectUrl: "https://complejodonh.com.ar",
+  },
+  {
+    name: "Lic. Belén Santa Cruz",
+    description:
+      "Sitio profesional para kinesiología respiratoria con diseño claro, sanitario y cercano. Presenta experiencia, especialidades, ubicación y llamados a contacto para solicitar turnos.",
+    tags: [
+      {
+        name: "web",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "salud",
+        color: "green-text-gradient",
+      },
+      {
+        name: "turnos",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "/projects/belen-santacruz-1.png",
+    images: [
+      "/projects/belen-santacruz-1.png",
+      "/projects/belen-santacruz-2.png",
+      "/projects/belen-santacruz-3.png",
+      "/projects/belen-santacruz-4.png",
+      "/projects/belen-santacruz-5.png"
+    ],
+    projectUrl: "https://belensantacruz.com.ar",
+  },
+  {
     name: "Melisa Santa Cruz",
     description:
-      "Plataforma Audiovisual de Alta Conversión. Desarrollo de una plataforma web optimizada para alto rendimiento visual. El reto era exhibir fotografía y video de drones en máxima resolución sin sacrificar los tiempos de carga. Se implementó una arquitectura de carga rápida y se diseñó una interfaz con llamados a la acción (CTAs) estratégicos hacia WhatsApp, optimizando el embudo de conversión y agilizando la contratación de servicios.",
+      "Plataforma audiovisual para exhibir fotografía y video con foco en impacto visual y conversión. La interfaz prioriza piezas multimedia, velocidad de carga y accesos rápidos a contacto.",
     tags: [
       {
         name: "react",
@@ -140,12 +198,12 @@ const projects: TProject[] = [
       "/meli5.webp",
       "/meli6.webp",
     ],
-    sourceCodeLink: "https://github.com/",
+    isPrivate: true,
   },
   {
     name: "Kinegest",
     description:
-      "Sistema de gestión integral a medida para optimizar flujos de trabajo en consultorios de kinesiología y rehabilitación. Desarrollado como PWA (Progressive Web App), permite su instalación nativa en cualquier dispositivo. Centraliza la administración de turnos, evolución física de pacientes e historias clínicas, brindando a la profesional acceso inmediato y seguro desde cualquier lugar.",
+      "Sistema de gestión integral para consultorios de kinesiología y rehabilitación. Centraliza turnos, pacientes, evolución física e historias clínicas en una PWA privada con acceso seguro.",
     tags: [
       {
         name: "react",
@@ -172,7 +230,69 @@ const projects: TProject[] = [
       "/kinegest-4.webp",
       "/kinegest-5.webp",
     ],
-    sourceCodeLink: "https://github.com/",
+    isPrivate: true,
+  },
+  {
+    name: "Lic. Sofía Burgos",
+    description:
+      "Sitio web profesional para la Licenciada Sofía Burgos. Presenta información detallada sobre sus servicios, especialidades y vías de contacto de manera clara y accesible.",
+    tags: [
+      {
+        name: "web",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "profesional",
+        color: "green-text-gradient",
+      },
+    ],
+    image: "/licsofburgos-1.png",
+    images: [
+      "/licsofburgos-1.png",
+      "/licsofburgos-2.png",
+      "/licsofburgos-3.png",
+      "/licsofburgos-4.png",
+      "/licsofburgos-5.png",
+      "/licsofburgos-6.png",
+      "/licsofburgos-7.png",
+      "/licsofburgos-8.png",
+      "/licsofburgos-9.png",
+      "/licsofburgos-10.png",
+      "/licsofburgos-11.png",
+      "/licsofburgos-12.png",
+      "/licsofburgos-13.png"
+    ],
+    projectUrl: "https://licsofburgos.netlify.app/",
+  },
+  {
+    name: "Reservas RC",
+    description:
+      "Sistema web privado para la gestión eficiente de reservas y turnos. Permite administrar el calendario de manera ágil a través de una plataforma intuitiva y segura.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "sistema",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "reservas",
+        color: "orange-text-gradient",
+      },
+    ],
+    image: "/reservasrc-1.png",
+    images: [
+      "/reservasrc-1.png",
+      "/reservasrc-2.png",
+      "/reservasrc-3.png",
+      "/reservasrc-4.png",
+      "/reservasrc-5.png",
+      "/reservasrc-6.png",
+      "/reservasrc-7.png"
+    ],
+    isPrivate: true,
   },
 ];
 

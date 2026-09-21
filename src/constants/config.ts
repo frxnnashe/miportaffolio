@@ -40,16 +40,16 @@ type TConfig = {
 
 export const config: TConfig = {
   html: {
-    title: "Francisco Rocchia — Soluciones Tecnológicas",
-    fullName: "Francisco Rocchia",
+    title: "GJR Desarrollos",
+    fullName: "GJR Desarrollos",
     email: "franciscorocchia@gmail.com",
   },
   hero: {
-    name: "Francisco Rocchia",
-    p: ["Desarrollo soluciones tecnológicas", "que optimizan procesos empresariales"],
+    name: "GJR Desarrollos",
+    p: ["Software a medida", "para potenciar tu negocio"],
   },
   contact: {
-    p: "Ponte en contacto",
+    p: "Hablemos de tu proyecto",
     h2: "Contacto.",
     form: {
       name: {
@@ -59,19 +59,20 @@ export const config: TConfig = {
       email: { span: "Tu Email", placeholder: "¿Cuál es tu email?" },
       message: {
         span: "Tu Mensaje",
-        placeholder: "¿Qué quieres decirme?",
+        placeholder: "¿Qué necesitas desarrollar?",
       },
     },
   },
   sections: {
     about: {
-      p: "Introducción",
-      h2: "Visión General.",
-      content: `Diseño web orientado a resultados para personas reales. Desarrollo herramientas digitales que optimizan procesos empresariales, mejoran la eficiencia operativa y generan valor medible para organizaciones.`,
+      p: "Empresa",
+      h2: "Soluciones digitales a medida.",
+      content:
+        "En GJR Desarrollos creamos sitios web, sistemas privados y herramientas digitales pensadas para mejorar procesos reales. También combinamos estrategia de marca, redes sociales, contenidos y campañas para atraer clientes, convertir oportunidades y fomentar la fidelización.",
     },
     experience: {
-      p: "Mi trayectoria profesional",
-      h2: "Experiencia Laboral.",
+      p: "Trayectoria",
+      h2: "Experiencia.",
     },
     feedbacks: {
       p: "Testimonios de clientes",
@@ -80,7 +81,8 @@ export const config: TConfig = {
     works: {
       p: "Casos de éxito",
       h2: "Proyectos.",
-      content: `Proyectos que demuestran mi capacidad para resolver desafíos complejos mediante soluciones tecnológicas personalizadas.`,
+      content:
+        "Una selección de webs públicas y sistemas privados desarrollados para clientes de distintos rubros.",
     },
   },
 };

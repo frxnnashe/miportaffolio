@@ -1,55 +1,65 @@
 {
   "nav": {
-    "about": "Sobre mí",
-    "work": "Trabajo",
+    "about": "Empresa",
+    "work": "Proyectos",
     "contact": "Contacto",
     "translate": "EN"
   },
   "hero": {
-    "greeting": "Hola, soy",
-    "role1": "Desarrollo soluciones tecnológicas",
-    "role2": "que optimizan procesos empresariales"
+    "greeting": "Somos",
+    "role1": "Software a medida",
+    "role2": "para potenciar tu negocio"
   },
   "about": {
-    "subtitle": "Introducción",
-    "title": "Visión General.",
-    "content": "Diseño web orientado a resultados para personas reales. Desarrollo herramientas digitales que optimizan procesos empresariales, mejoran la eficiencia operativa y generan valor medible para organizaciones."
+    "subtitle": "Empresa",
+    "title": "Soluciones digitales a medida.",
+    "content": "En GJR Desarrollos creamos sitios web, sistemas privados y herramientas digitales pensadas para mejorar procesos reales. También combinamos estrategia de marca, redes sociales, contenidos y campañas para atraer clientes, convertir oportunidades y fomentar la fidelización."
+  },
+  "services": {
+    "software": {
+      "title": "Desarrollo de sistemas a medida",
+      "description": "Herramientas adaptadas a tus procesos, con control y reportes claros."
+    },
+    "automation": {
+      "title": "Automatización de procesos",
+      "description": "Menos tareas repetitivas y mejor seguimiento de la información."
+    },
+    "websites": {
+      "title": "Sitios web comerciales",
+      "description": "Presencia digital que presenta tus servicios y genera consultas."
+    },
+    "consulting": {
+      "title": "Consultoría tecnológica",
+      "description": "Diagnóstico y soluciones digitales para cada etapa de tu negocio."
+    },
+    "marketing": {
+      "title": "Agencia de marketing",
+      "description": "Marca, redes, contenidos y campañas para atraer, convertir y fidelizar clientes."
+    }
   },
   "tech": {
-    "subtitle": "Tecnologías que domino",
+    "subtitle": "Tecnologías que usamos",
     "title": "Tech Stack."
   },
   "works": {
     "subtitle": "Casos de éxito",
     "title": "Proyectos.",
-    "content": "Proyectos que demuestran mi capacidad para resolver desafíos complejos mediante soluciones tecnológicas personalizadas.",
-    "viewProject": "Ver proyecto →"
+    "content": "Una selección de webs públicas y sistemas privados desarrollados para clientes de distintos rubros.",
+    "viewProject": "Ver web →",
+    "privateProject": "Sistema privado",
+    "openImage": "Ampliar captura",
+    "closeImage": "Cerrar"
   },
   "feedbacks": {
     "subtitle": "Testimonios de clientes",
     "title": "Opiniones."
   },
   "contact": {
-    "subtitle": "Ponte en contacto",
+    "subtitle": "Hablemos de tu proyecto",
     "title": "Contacto.",
-    "form": {
-      "name": {
-        "label": "Tu Nombre",
-        "placeholder": "¿Cómo te llamas?"
-      },
-      "email": {
-        "label": "Tu Email",
-        "placeholder": "¿Cuál es tu email?"
-      },
-      "message": {
-        "label": "Tu Mensaje",
-        "placeholder": "¿Qué quieres decirme?"
-      },
-      "submit": "Enviar",
-      "sending": "Enviando...",
-      "success": "¡Gracias! Te responderé pronto.",
-      "error": "Algo salió mal. Intenta de nuevo."
-    }
+    "description": "Contanos qué proyecto tenés en mente y conversemos directamente por WhatsApp.",
+    "whatsappButton": "Escribir por WhatsApp",
+    "whatsappMessage": "Hola, quiero hacer una consulta desde el portafolio de GJR Desarrollos."
   },
   "footer": {
     "email": "Email",
@@ -57,6 +67,6 @@
     "rights": "Todos los derechos reservados"
   },
   "meta": {
-    "title": "Francisco Rocchia — Soluciones Tecnológicas"
+    "title": "GJR Desarrollos"
   }
 }

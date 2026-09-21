@@ -26,7 +26,8 @@ export type TProject = {
   }[];
   image: string;
   images?: string[];
-  sourceCodeLink: string;
+  projectUrl?: string;
+  isPrivate?: boolean;
 } & Required<Pick<TCommonProps, "name">>;
 
 export type TTechnology = Required<Omit<TCommonProps, "title">>;
@@ -35,7 +36,10 @@ export type TNavLink = {
   id: string;
 } & Required<Pick<TCommonProps, "title">>;
 
-export type TService = Required<Omit<TCommonProps, "name">>;
+export type TService = {
+  id: string;
+  icon: string;
+};
 
 export type TMotion = {
   direction: "up" | "down" | "left" | "right" | "";
